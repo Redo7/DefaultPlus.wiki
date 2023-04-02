@@ -1,1 +1,1 @@
-Manual setup content
+# Will add later, use the .PDF files provided in the [release](https://github.com/Redo7/DefaultPlus/releases).
