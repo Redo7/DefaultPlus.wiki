@@ -1,1 +1,1 @@
-Follow me on [Twitter](https://twitter.com/R3do_)
+Follow me on [Twitter](https://twitter.com/R3do_) for more cool stuff
