@@ -10,7 +10,7 @@ If you haven’t already done that. Right click the .zip file you downloaded and
 
 ##### Chrome/Edge/Opera only.
 
-Go to the [widget.io chroime web store page](https://chrome.google.com/webstore/detail/widgetio/fcgbjpajcfjnjgfdeookpnoefgcliljj) and click on the installation button. You may be ask to give installation permission if you use a chromium based browser that isn’t chrome. Allow it and proceed.
+Go to the [widget.io chrome web store page](https://chrome.google.com/webstore/detail/widgetio/fcgbjpajcfjnjgfdeookpnoefgcliljj) and click on the installation button. You may be ask to give installation permission if you use a chromium based browser that isn’t chrome. Allow it and proceed.
 
 # Open StreamElements
 
